@@ -1,0 +1,46 @@
+{
+  "name": "chat-application",
+  "version": "0.1.0",
+  "description": "Real-time room-based chat application frontend built with React and Socket.IO Client.",
+  "private": true,
+  "dependencies": {
+    "@testing-library/jest-dom": "^4.2.4",
+    "@testing-library/react": "^9.5.0",
+    "@testing-library/user-event": "^7.2.1",
+    "lucide-react": "^0.105.0",
+    "query-string": "^6.13.5",
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0",
+    "react-emoji": "^0.5.0",
+    "react-router": "^5.2.0",
+    "react-router-dom": "^5.2.0",
+    "react-scripts": "3.4.1",
+    "react-scroll-to-bottom": "^4.0.0",
+    "socket.io-client": "^2.3.1"
+  },
+  "scripts": {
+    "build:css": "npx tailwindcss -i ./src/styles/input.css -o ./src/styles/output.css",
+    "start": "npm run build:css && node -e \"process.exit(require('child_process').spawnSync(process.execPath, ['--openssl-legacy-provider', require.resolve('react-scripts/scripts/start')], {stdio: 'inherit'}).status)\"",
+    "build": "npm run build:css -- --minify && node -e \"process.exit(require('child_process').spawnSync(process.execPath, ['--openssl-legacy-provider', require.resolve('react-scripts/scripts/build')], {stdio: 'inherit'}).status)\"",
+    "test": "node -e \"process.exit(require('child_process').spawnSync(process.execPath, ['--openssl-legacy-provider', require.resolve('react-scripts/scripts/test')], {stdio: 'inherit'}).status)\"",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": "react-app"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
