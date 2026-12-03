@@ -1,7 +1,12 @@
 {
   "name": "chat-application",
   "version": "0.1.0",
-  "description": "Real-time room-based chat application frontend built with React and Socket.IO Client.",
+  "description": "Real-time room-based chat application frontend built with React, Tailwind CSS, and Socket.IO Client.",
+  "author": "Dheeraj Kumar <connecttodheerajkumar@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DheerajKumar6647/Chat-Application.git"
+  },
   "private": true,
   "dependencies": {
     "@testing-library/jest-dom": "^4.2.4",

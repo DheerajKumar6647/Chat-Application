@@ -2,6 +2,11 @@
   "name": "chat-application-server",
   "version": "1.0.0",
   "description": "Socket.IO and Express backend server for the real-time chat application.",
+  "author": "Dheeraj Kumar <connecttodheerajkumar@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DheerajKumar6647/Chat-Application.git"
+  },
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
